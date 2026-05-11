@@ -1,0 +1,70 @@
+{
+    "config": {
+        "title": "Zaptec Controller",
+        "abort": {
+            "single_instance_allowed": "Only a single instance of Zaptec Controller is allowed."
+        },
+        "step": {
+            "user": {
+                "data": {
+                    "host": "Host",
+                    "installation_id": "Installation ID",
+                    "password": "Password",
+                    "username": "Username",
+                    "grid_consumption_entity": "Total grid consumption entity",
+                    "battery_consumption_entity": "Battery consumption entity (optional)",
+                    "battery_soc_entity": "Battery SOC entity (optional)",
+                    "charger_consumption_entity": "Total charger consumption entity"
+                },
+                "data_description": {
+                    "host": "IP address or hostname of your Zaptec controller.",
+                    "installation_id": "The ID of the installation to monitor.",
+                    "password": "Your Zaptec account password.",
+                    "username": "Your Zaptec account username.",
+                    "grid_consumption_entity": "Sensor entity for total grid consumption in kW.",
+                    "battery_consumption_entity": "Sensor entity for battery consumption.",
+                    "battery_soc_entity": "Sensor entity for battery state of charge (SOC).",
+                    "charger_consumption_entity": "Sensor entity for total charger consumption."
+                },
+                "description": "Configure Zaptec Controller."
+            }
+        }
+    },
+    "entity": {
+        "number": {
+            "fast_limit": {
+                "name": "Fast charge limit"
+            },
+            "slow_limit": {
+                "name": "Slow charge limit"
+            }
+        },
+        "select": {
+            "charge_mode": {
+                "name": "Charge mode",
+                "state": {
+                    "fast": "Fast",
+                    "overproduction": "Overproduction",
+                    "slow": "Slow"
+                }
+            }
+        },
+        "sensor": {
+            "meter": {
+                "name": "Meter"
+            },
+            "mode": {
+                "name": "Operation mode"
+            },
+            "power": {
+                "name": "Power"
+            },
+            "target_power": {
+                "name": "Target power"
+            },
+            "eco_power": {
+                "name": "Eco power"
+            }
+        }
+    }
+}
